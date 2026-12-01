@@ -1,5 +1,8 @@
 # Workshop: trading strategies
 
+# Workshop 2: 01.Dec 2026
+Today we applied the strategies presented in the .ipynb file.
+
 ## What you need first
 
 1. **Python 3.10 or newer:** https://www.python.org/downloads/
