@@ -1,7 +1,17 @@
 # Workshop: trading strategies
 
 # Workshop 2: 01.Dec 2026
-Today we applied the strategies presented in the .ipynb file.
+Today we applied the trading strategies we learned in the following files:
+
+evaluation.py
+trading.ipynb
+
+with the example_prices.csv
+
+# Workshop 3: 08.Dec 2026
+Today we learned about Monte Carlo approaches in finance, applied in the following files:
+
+apw3_live.ipynb
 
 ## What you need first
 
