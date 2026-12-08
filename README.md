@@ -13,6 +13,10 @@ Today we learned about Monte Carlo approaches in finance, applied in the followi
 
 apw3_live.ipynb
 
+
+
+
+
 ## What you need first
 
 1. **Python 3.10 or newer:** https://www.python.org/downloads/
